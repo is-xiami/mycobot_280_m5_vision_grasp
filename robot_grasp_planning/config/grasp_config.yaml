@@ -1,0 +1,23 @@
+grasp_pose_generator:
+  ros__parameters:
+    use_sim_time: true
+    base_frame: g_base
+    object_size_m: 0.03
+    # TCP 距物体中心的接近偏移：闭合后夹持面中心大约落在物体中心。
+    approach_distance_m: 0.008
+    # 预抓取 7 cm：从碰撞网格量得指尖只比 TCP 低 1.3 cm（left1 尖端
+    # y=0.0741，right1 0.0745，TCP y=0.0612，gripper_base 系），
+    # 7 cm 时指尖距方块上表面约 4.2 cm；即使降到 5 cm 仍有约 2.2 cm 净空。
+    pregrasp_distance_m: 0.07
+    # 抬升 6 cm 足以离开桌面，retreat 再升 4 cm（累计 10 cm）即可避开障碍。
+    lift_distance_m: 0.06
+    retreat_distance_m: 0.04
+    grasp_yaw_rad: 0.0
+    # 开度对应内夹持面间距约 39.4 mm；闭合目标约 26.2 mm。
+    gripper_open_rad: 0.12
+    gripper_close_rad: -0.33
+    # 放置区中心（g_base），与 grasp_test.world 中 place_target 标记一致。
+    place_center_m: [0.10, 0.10, -0.015]
+    place_pregrasp_distance_m: 0.07
+    place_approach_distance_m: 0.008
+    place_retreat_distance_m: 0.04

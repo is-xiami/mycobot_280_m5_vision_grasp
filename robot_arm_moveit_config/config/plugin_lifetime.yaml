@@ -1,0 +1,16 @@
+tested_moveit_version: 2.12.4
+libraries:
+- package: moveit_simple_controller_manager
+  library: libmoveit_simple_controller_manager.so
+- package: moveit_kinematics
+  library: libmoveit_kdl_kinematics_plugin.so
+- package: moveit_planners_ompl
+  library: libmoveit_ompl_planner_plugin.so
+- package: moveit_ros_move_group
+  library: libmoveit_move_group_default_capabilities.so
+- package: moveit_ros_planning
+  library: libmoveit_default_planning_request_adapter_plugins.so
+- package: moveit_ros_planning
+  library: libmoveit_default_planning_response_adapter_plugins.so
+- package: moveit_core
+  library: libmoveit_collision_detection_fcl.so

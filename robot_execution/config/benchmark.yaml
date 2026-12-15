@@ -1,0 +1,27 @@
+# 用通配符键：launch 传入的 trials 覆盖值同样以 /** 写成参数文件，
+# 两个通配段按文件顺序合并，后加载的 launch 覆盖值生效。若写成节点名
+# grasp_benchmark:，节点专属参数会压过通配覆盖，trials:=N 就失效了。
+/**:
+  ros__parameters:
+    trials: 30
+    random_seed: 20261215
+    output_path: /home/xiami/ROS/mycobot_280_m5/work/phase2/benchmark_results.json
+    cube_model: red_cube
+    world_name: default
+    cube_center_z_m: 0.765
+    # g_base 原点在世界系中的 x,y；只用于把采样换算成 Gazebo 世界坐标。
+    base_origin_world_m: [0.30, 0.0]
+    sample_x_range_m: [0.155, 0.185]
+    sample_y_range_m: [-0.175, -0.145]
+    sample_yaw_range_rad: [-0.15, 0.15]
+    place_target_world_m: [0.40, 0.10]
+    place_tolerance_m: 0.035
+    rest_z_tolerance_m: 0.02
+    detection_match_tolerance_m: 0.015
+    perception_wait_s: 8.0
+    max_pose_retries: 2
+    settle_after_set_pose_s: 2.0
+    settle_before_start_s: 1.0
+    settle_after_result_s: 2.0
+    result_timeout_s: 360.0
+    startup_delay_s: 5.0

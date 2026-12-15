@@ -1,0 +1,13 @@
+observation_node:
+  ros__parameters:
+    use_sim_time: true
+    rgb_topic: /camera/image
+    depth_topic: /camera/depth_image
+    info_topic: /camera/camera_info
+    joint_topic: /joint_states
+    base_frame: g_base
+    tcp_frame: gripper_tcp
+    sync_slop_s: 0.02
+    state_tolerance_s: 0.05
+    pending_timeout_s: 2.0
+    depth_uint16_scale: 0.001

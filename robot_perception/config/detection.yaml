@@ -1,0 +1,15 @@
+object_detector:
+  ros__parameters:
+    use_sim_time: true
+    base_frame: g_base
+    object_size_m: 0.03
+    min_area_px: 30
+    hsv_lower: [0, 120, 80]
+    hsv_upper: [10, 255, 255]
+    hsv_lower_wrap: [170, 120, 80]
+    hsv_upper_wrap: [179, 255, 255]
+    min_depth_m: 0.1
+    max_depth_m: 2.0
+    top_band_m: 0.006
+    min_top_extent_ratio: 0.75
+    max_top_extent_ratio: 1.3

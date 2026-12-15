@@ -1,0 +1,12 @@
+# Python 侧依赖。
+# ROS 2（rclpy、rviz2）、Gazebo、MoveIt 不能通过 pip 安装，
+# 请按 README 的 apt 命令安装。
+numpy>=1.26
+PyYAML>=6.0
+
+# 仅 robot_arm/scripts/estimate_link_inertia.py（离线惯性估算）需要；
+# 正常仿真运行不需要。
+trimesh>=4.0
+
+# 图像处理使用系统包 python3-opencv（apt），
+# 不要用 pip 的 opencv-python 覆盖，避免与 cv_bridge/ROS 环境冲突。
